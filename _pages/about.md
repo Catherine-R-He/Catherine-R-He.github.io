@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an incoming Member of Technical Staff on the World Models team at [Dyna Robotics](https://www.dyna.co). My research spans multimodal understanding and reasoning, AI agents, and image and video generation.
+I am a research scientist working on world model pre-training at [Dyna Robotics](https://www.dyna.co). My research spans multimodal understanding and reasoning, AI agents, and image and video generation.
 
 In industry, I have interned at AWS Agentic AI, working on post-training for agentic models in production, and at ByteDance, working on entity-consistent long video generation.
 
@@ -52,6 +52,7 @@ I earned my PhD in Computer Science from [Rice University](https://csweb.rice.ed
 
 
 # Work Experience
+- *Nov 2026 - Present*, Research Scientist, Dyna Robotics (World model pre-training).
 - *May 2026 - Aug 2026*, Applied Scientist Intern, Amazon AWS AI Labs (Amazon Quick Science Team @ Agentic AI).
 - *Jan 2026 - May 2026*, Research Scientist Intern, ByteDance (NextGen Recommendation Team; worked with ByteDance Seed).
 - *May 2025 - Nov 2025*, Applied Scientist Intern, Amazon AWS AI Labs (Amazon Quick Science Team @ Agentic AI).
