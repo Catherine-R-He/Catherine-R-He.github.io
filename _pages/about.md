@@ -52,7 +52,7 @@ I earned my PhD in Computer Science from [Rice University](https://csweb.rice.ed
 
 
 # Work Experience
-- *Nov 2026 - Present*, Research Scientist, Dyna Robotics (World model pre-training).
+- *Nov 2026 - Present*, Member of Technical Staff (Research), Dyna Robotics (World model pre-training).
 - *May 2026 - Aug 2026*, Applied Scientist Intern, Amazon AWS AI Labs (Amazon Quick Science Team @ Agentic AI).
 - *Jan 2026 - May 2026*, Research Scientist Intern, ByteDance (NextGen Recommendation Team; worked with ByteDance Seed).
 - *May 2025 - Nov 2025*, Applied Scientist Intern, Amazon AWS AI Labs (Amazon Quick Science Team @ Agentic AI).
